@@ -105,7 +105,7 @@ if (apps.Length = 0) {
                               . " w" ICON_SIZE " h" ICON_SIZE, "")
         hIcon := GetIcon(app.Icon, app.IconNum)
         if (hIcon)
-            pic.Value := hIcon
+            try pic.Value := "HICON:" hIcon
         pic.OnEvent("Click", Launch.Bind(app.Link))
 
         lbl := popup.AddText("x" x " y" (y + ICON_SIZE + 8)
