@@ -183,4 +183,4 @@ TrayNotify(wParam, lParam, msg, hwnd) {
 }
 
 ; Win+` (the key above Tab) also opens/closes the grid.
-#``::TogglePopup()
+#vkC0::TogglePopup()
